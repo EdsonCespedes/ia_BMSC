@@ -1,6 +1,6 @@
 fastapi
 uvicorn
 pandas
-xgboost
+numpy
 scikit-learn
-python-multipart
+xgboost
